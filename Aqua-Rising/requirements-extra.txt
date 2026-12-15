@@ -1,0 +1,9 @@
+# ใช้เฉพาะ WangchanBERTa
+torch
+transformers
+sentencepiece
+accelerate
+# ใช้เฉพาะ Sentinel-1
+rasterio
+numpy
+scipy

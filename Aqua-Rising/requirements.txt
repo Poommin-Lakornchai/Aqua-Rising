@@ -1,0 +1,15 @@
+pandas
+scikit-learn
+joblib
+feedparser
+requests
+trafilatura
+googlenewsdecoder
+sqlalchemy
+psycopg2-binary
+fastapi
+uvicorn
+streamlit
+folium
+streamlit-folium
+plotly
